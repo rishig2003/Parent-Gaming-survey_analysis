@@ -1,0 +1,170 @@
+{
+  "n_responses": 100,
+  "survey_date_range": "Dec 2020 (Timestamps in data)",
+  "n_gaming_households": 67,
+  "plays_games": {
+    "Yes": 45,
+    "No": 33,
+    "Sometimes": 22
+  },
+  "statements": {
+    "Online Gaming can be beneficial to kids": {
+      "mean": 3.12,
+      "pct_top2_agree": 38.8
+    },
+    "Online Gaming is a good stress-buster": {
+      "mean": 3.49,
+      "pct_top2_agree": 55.2
+    },
+    "Online Gaming is a good way for kids to socialize": {
+      "mean": 2.73,
+      "pct_top2_agree": 28.4
+    },
+    "Online Gaming can be a profitable career for kids": {
+      "mean": 2.76,
+      "pct_top2_agree": 29.9
+    },
+    "Online Gaming requires parental supervision": {
+      "mean": 3.99,
+      "pct_top2_agree": 71.6
+    },
+    "Online Gaming can be a distraction": {
+      "mean": 4.16,
+      "pct_top2_agree": 86.6
+    },
+    "Online Games are violent in nature": {
+      "mean": 3.54,
+      "pct_top2_agree": 46.3
+    },
+    "Online Gaming can have dangerous consequences": {
+      "mean": 3.73,
+      "pct_top2_agree": 67.2
+    },
+    "Online Gaming is a waste of money": {
+      "mean": 3.28,
+      "pct_top2_agree": 40.3
+    }
+  },
+  "fears": {
+    "Online Games can be addictive": {
+      "mean": 2.51,
+      "pct_medium_or_high_fear": 94.0
+    },
+    "Online Games can cause violent/aggressive behaviour": {
+      "mean": 2.03,
+      "pct_medium_or_high_fear": 79.1
+    },
+    "Online Games exposes kids to age-inappropriate content": {
+      "mean": 2.28,
+      "pct_medium_or_high_fear": 88.1
+    },
+    "Online Games can affect academic performance": {
+      "mean": 2.4,
+      "pct_medium_or_high_fear": 91.0
+    },
+    "Online Games can have adverse health affects": {
+      "mean": 2.21,
+      "pct_medium_or_high_fear": 83.6
+    }
+  },
+  "family_impact": {
+    "Frustrations in the family due to kids' Online Gaming behavior": {
+      "mean": 1.76,
+      "pct_any_impact": 91.0,
+      "pct_high_impact": 22.4
+    },
+    "Arguments/conflicts in the family due to kids' Online behavior": {
+      "mean": 1.61,
+      "pct_any_impact": 85.1,
+      "pct_high_impact": 20.9
+    },
+    "Strain in parent-child relationship due to kids' Online Gaming Behavior": {
+      "mean": 1.57,
+      "pct_any_impact": 80.6,
+      "pct_high_impact": 22.4
+    }
+  },
+  "parent_role": {
+    "I have played Online Games myself": 41.0,
+    "I know my kids' favorite Online Games": 47.0,
+    "I understand why my kids play Online Games": 53.0,
+    "I have sometimes played Online Games with my kids": 32.0,
+    "I am not interested in playing/learning about Online Games": 35.0,
+    "I think its necessary to place rules for kids' Online Gaming behaviour": 65.0
+  },
+  "household_rules": {
+    "I only allow my kid/s to play Online Games on certain days of the week": 25.0,
+    "I only allow my kid/s to play Online Games at certain times of the day": 34.0,
+    "I only allow my kid/s to play Online Games for a fixed duration of time (eg. one hour)": 35.0,
+    "I do not allow my kid/s to play Online Games during exams": 35.0,
+    "I only allow my kid/s to play certain kinds of Online Games": 40.0,
+    "I only allow my kid/s to spend a certain amount of money on Online Games": 32.0,
+    "I have no rules whatsoever": 20.0
+  },
+  "mean_benefit_belief_1to5": 3.03,
+  "mean_risk_belief_1to5": 3.68,
+  "mean_fear_0to3": 2.29,
+  "mean_family_impact_0to3": 1.65,
+  "pct_see_benefits_yet_fear_addiction": 23.0,
+  "corr_parent_engagement_vs_fear": -0.32,
+  "corr_parent_engagement_vs_family_impact": -0.105,
+  "corr_parent_engagement_vs_rules_count": 0.21,
+  "pearson_benefit_belief_vs_fear": -0.2,
+  "co_play_parents_pct": 32.0,
+  "fear_mean_co_play": 2.14,
+  "fear_mean_no_co_play": 2.42,
+  "impact_mean_co_play": 1.69,
+  "impact_mean_no_co_play": 1.61,
+  "co_play_vs_fear_pvalue": 0.041,
+  "co_play_vs_impact_pvalue": 0.7231,
+  "fear_by_kid_age": {
+    "Adolescents (13-17 years old)": 1.96,
+    "Adults (18 years and above)": 2.26,
+    "Infants/Toddlers (0-3 years old)": 1.8,
+    "Pre-school (4-5 years old)": 2.12,
+    "School Age (6-12 years old)": 2.51
+  },
+  "game_mentions": {
+    "PUBG": 12,
+    "Free Fire": 7,
+    "Minecraft": 4,
+    "Fortnite": 1,
+    "Call of Duty / COD": 5,
+    "Candy Crush": 13,
+    "Among Us": 8,
+    "Roblox": 1,
+    "Counter Strike": 4
+  },
+  "pct_unsure_what_games_kids_play": 4.5,
+  "demographics": {
+    "gender": {
+      "Female": 43,
+      "Male": 24
+    },
+    "kid_age": {
+      "School Age (6-12 years old)": 25,
+      "Adults (18 years and above)": 23,
+      "Adolescents (13-17 years old)": 10,
+      "Pre-school (4-5 years old)": 8,
+      "Infants/Toddlers (0-3 years old)": 1
+    },
+    "top_cities": {
+      "Other": 19,
+      "Kolkata": 17,
+      "Bangalore": 14,
+      "Delhi": 6,
+      "Mumbai": 5,
+      "Hyderabad": 3,
+      "Chennai": 2,
+      "Pune": 1
+    },
+    "occupation_top": {
+      "Working Professional": 28,
+      "Housewife": 12,
+      "Entrepreneur": 10,
+      "Retiree": 9,
+      "Unemployed": 6,
+      "High school teacher": 1
+    }
+  }
+}
