@@ -8,7 +8,7 @@ A data-analysis project exploring how parents perceive online gaming, including 
 
 ## Overview
 
-This repository contains a reproducible analysis of **100 parent survey responses** collected in **December 2020**. The survey examines whether children play online games, parents’ attitudes toward gaming, fears and perceived family impact, and the rules used at home.
+This repository contains an analysis of **100 parent survey responses** collected in **December 2020**. The survey examines whether children play online games, parents’ attitudes toward gaming, fears and perceived family impact, and the rules used at home.
 
 A major limitation of the form is branching: **33 respondents** said their child does not play online games, so the detailed attitude, fear, impact, and parent-role sections apply to **67 gaming households** (45 “Yes” and 22 “Sometimes”).
 
